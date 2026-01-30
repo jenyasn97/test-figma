@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+html, body, #root { margin: 0; padding: 0; }
+
+@layer components {
+  .header-gradient {
+    background: #F9FAFF;
+  }
+  @media (min-width: 640px) {
+    .header-gradient {
+      background: linear-gradient(to right, #F9FAFF 50%, transparent 50%);
+    }
+  }
+}
